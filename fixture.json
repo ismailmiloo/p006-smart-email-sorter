@@ -1,0 +1,29 @@
+{
+  "rights": "Original synthetic fictional messages; no mailbox data.",
+  "train": [
+    {"id":"t1","folder":"work","text":"project meeting agenda team deadline"},
+    {"id":"t2","folder":"work","text":"team project review meeting schedule"},
+    {"id":"t3","folder":"work","text":"project deadline report agenda team"},
+    {"id":"t4","folder":"work","text":"meeting schedule report team review"},
+    {"id":"t5","folder":"finance","text":"invoice payment receipt account billing"},
+    {"id":"t6","folder":"finance","text":"bank account payment statement invoice"},
+    {"id":"t7","folder":"finance","text":"billing receipt statement payment bank"},
+    {"id":"t8","folder":"finance","text":"account invoice billing bank receipt"},
+    {"id":"t9","folder":"social","text":"family dinner party friends weekend"},
+    {"id":"t10","folder":"social","text":"friends picnic family birthday party"},
+    {"id":"t11","folder":"social","text":"weekend dinner birthday picnic friends"},
+    {"id":"t12","folder":"social","text":"family party picnic dinner weekend"}
+  ],
+  "holdout": [
+    {"id":"h1","folder":"work","text":"team meeting project review tomorrow"},
+    {"id":"h2","folder":"work","text":"report deadline agenda schedule updated"},
+    {"id":"h3","folder":"finance","text":"invoice billing receipt attached"},
+    {"id":"h4","folder":"finance","text":"bank statement account payment received"},
+    {"id":"h5","folder":"social","text":"family birthday party invitation"},
+    {"id":"h6","folder":"social","text":"friends weekend picnic dinner outdoors"}
+  ],
+  "abstention": [
+    {"id":"a1","text":"volcano nebula telescope orbit"},
+    {"id":"a2","text":"project invoice family"}
+  ]
+}

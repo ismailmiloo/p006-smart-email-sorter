@@ -1,0 +1,55 @@
+{
+  "project_id": "P006",
+  "source_files": [
+    {
+      "source_path": "Agent-Learning-Lab/p006-email-sorter/sorter.py",
+      "packaged_path": "sorter.py",
+      "sha256": "75b048b57579017644f807e536be401a9faba35800b1fe291f8098903c0c9596",
+      "canonical_acceptance_hash_match": true,
+      "review_hash_match": true
+    },
+    {
+      "source_path": "Agent-Learning-Lab/p006-email-sorter/test_sorter.py",
+      "packaged_path": "test_sorter.py",
+      "sha256": "c53ddee103d05764139a9cc6087d6ac9e9a4671402107a2fb6e128982e248f50",
+      "canonical_acceptance_hash_match": true,
+      "review_hash_match": true
+    },
+    {
+      "source_path": "Agent-Learning-Lab/p006-email-sorter/fixture.json",
+      "packaged_path": "fixture.json",
+      "sha256": "95c1d6bd1aa66ae0dc16cd30eb587dc3cb2ce8e52b28ce5f437ba37e13569a1e",
+      "canonical_acceptance_hash_match": true,
+      "review_hash_match": false
+    }
+  ],
+  "original_criteria": {
+    "method": "Assign synthetic messages to folders without sending or moving real email",
+    "metric": "macro F1 and abstention coverage",
+    "threshold_policy": "Exact deterministic invariants must pass; empirical task threshold and frozen held-out oracle must be approved before training/evaluation, not chosen after results.",
+    "test_ids": [
+      "p006-unit",
+      "p006-cli"
+    ],
+    "registry_status": "PASS",
+    "accepted_scope": "Synthetic three-folder NB and abstention; dry-run only, not real mail accuracy.",
+    "acceptance_receipt": "research/finish-and-atlas-20261106/learning/batch-20261106/acceptance.json",
+    "receipt_execution_this_review": "NOT_RUN",
+    "receipt_kind": "new_original_implementation",
+    "current_inspected_hash_matches": 2,
+    "current_inspected_hash_mismatches": []
+  },
+  "canonical_acceptance": {
+    "status": "PASS",
+    "test_ids": [
+      "p006-unit",
+      "p006-cli"
+    ],
+    "scope": "Synthetic three-folder NB and abstention; dry-run only, not real mail accuracy."
+  },
+  "production_changes": "NONE; source, original tests and selected fictional fixture are byte-identical",
+  "rights": "MIT (house instrument, owner-delegated grant); owned synthetic fixtures CC0-1.0",
+  "retained_notices": [],
+  "shared_dependency": null,
+  "fixture_evidence": "Known retained synthetic fixture, not fresh independent generalization evidence"
+}

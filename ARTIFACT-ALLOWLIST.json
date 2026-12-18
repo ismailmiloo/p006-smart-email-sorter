@@ -1,0 +1,10 @@
+[
+  ".gitignore",
+  "ARTIFACT-ALLOWLIST.json",
+  "README.md",
+  "RUNTIME.json",
+  "SOURCE-PROVENANCE.json",
+  "fixture.json",
+  "sorter.py",
+  "test_sorter.py"
+]
